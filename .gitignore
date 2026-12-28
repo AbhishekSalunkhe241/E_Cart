@@ -1,0 +1,132 @@
+# ================================
+# Visual Studio & Build Artifacts
+# ================================
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Tt]est[Rr]esult*/
+[Ll]og/
+[Ll]ogs/
+*.log
+*.tmp
+*.temp
+*.cache
+*.Cache
+*.ilk
+*.meta
+*.pdb
+*.iobj
+*.pch
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.vspscc
+*.vssscc
+*.pidb
+*.svclog
+*.scc
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.userprefs
+
+# NuGet Packages (restore via packages.config)
+packages/
+!packages/repositories.config
+*.nupkg
+*.snupkg
+
+# ASP.NET & Publish artifacts
+*.Publish.xml
+*.publishsettings
+*.pubxml
+*.pubxml.user
+*.azurePubxml
+[Pp]ublish/
+[Pp]ublishScripts/
+*.[Pp]ublish.xml
+PrecompiledWeb/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# ================================
+# Sensitive Configuration & Secrets
+# ================================
+# Keep actual credentials out of Git; commit Web.config.example instead
+ECart/Web.config
+!ECart/Web.config.example
+!ECart/Web.Debug.config
+!ECart/Web.Release.config
+*.local.config
+*.secrets.config
+.env
+.env.*
+secrets.json
+
+# ================================
+# Oracle Wallets, Certificates & Keys
+# ================================
+wallet/
+wallets/
+**/wallet/
+**/wallets/
+tnsnames.ora
+sqlnet.ora
+ewallet.p12
+cwallet.sso
+*.sso
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+
+# ================================
+# Local Database Files & Backups
+# ================================
+*.bak
+*.backup
+*.dmp
+*.dump
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sdf
+*.csv
+App_Data/*.mdf
+App_Data/*.ldf
+App_Data/*.bak
+App_Data/*.db
+
+# ================================
+# Local Tooling & OS Files
+# ================================
+.github/copilot-instructions.md
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
