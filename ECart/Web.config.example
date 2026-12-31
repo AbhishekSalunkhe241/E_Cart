@@ -19,7 +19,7 @@
     <!-- SMTP Email Configuration (Passwordless SMTP Relay) -->
     <add key="SmtpHost" value="smtp.example.com" />
     <add key="SmtpPort" value="25" />
-    <add key="SmtpFrom" value="noreply@example.com" />
+    <add key="SmtpFrom" value="@example.com" />
     <add key="SmtpEnableSsl" value="false" />
   </appSettings>
   <system.web>
